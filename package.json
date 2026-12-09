@@ -20,8 +20,8 @@
     "node": ">=18.0.0"
   },
   "dependencies": {
-    "fastify": "^4.29.1",
+    "fastify": "^5.12.6",
     "pino": "^9.14.0",
-    "undici": "^6.21.0"
+    "undici": "^6.29.1"
   }
 }
